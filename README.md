@@ -7,7 +7,7 @@ High Energy Physicist (M.Sc., UNAM), Data Scientist and Software-AI Engineer wor
 - Research internship in the ATLAS group at Mainz University (2024): Di-Higgs analysis with full Run-2 data
 - External student of the ALICE (2020) and ATLAS (2024) collaborations
 
-**Industry:** 5+ years as a data scientist and AI engineer, working on ML models in production, MLOps, data pipelines and generative AI (RAG).
+**Industry:** 5+ years as a data scientist and AI engineer, working on ML models in production, MLOps, data pipelines and generative AI.
 
 **Selected publications**
 - A. Ortiz, E. A. Zepeda, *Extraction of the multiplicity dependence of multiparton interactions from LHC pp data using machine learning techniques*, J. Phys. G 48 (2021) 085014 · [doi](https://doi.org/10.1088/1361-6471/abef1e)
