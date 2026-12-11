@@ -1,6 +1,6 @@
 ### Erik Zepeda
 
-High Energy Physicist (M.Sc., UNAM) and data scientist working where **machine learning meets particle physics**.
+High Energy Physicist (M.Sc., UNAM), Data Scientist and Software-AI Engineer working where **machine learning meets particle physics**.
 
 **Research background**
 - Extracted multiparton interactions (MPI) from ALICE pp data with machine learning (M.Sc. thesis, Best Master's Thesis Prize 2022, ICN-UNAM)
